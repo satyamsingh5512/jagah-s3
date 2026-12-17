@@ -17,6 +17,12 @@ flowchart TB
 
 Jagah is a pure client-side S3 file explorer. It lets you connect to an AWS S3 bucket using temporary credentials and then browse folders, upload files, rename objects, and delete objects, all from your browser.
 
+## Overview
+
+![Jagah overview: connecting to a bucket and browsing its folders](docs/media/overview.gif)
+
+Recorded on the live site: connecting with temporary credentials and browsing folders. The bucket contents are sample data and the key shown is AWS's documented example key, not a real credential.
+
 ## 1. Secure Login
 ![Login Screen](docs/login.png)
 **Features:**
